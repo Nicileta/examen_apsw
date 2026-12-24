@@ -16,7 +16,7 @@ npm run dev
 
 Verifică dacă origin indică forkul tău. Deschide adresa afișată de Vite.
 În alt terminal, din același director, urmărește modificările cu `git status` și `git diff`.
-Completează RAPORT.md pe parcurs. Folosește `git add` și `git commit` pentru fiecare corecție separat și pentru funcționalitatea nouă. Sunt necesare minimum patru commituri descriptive.
+Folosește `git add` și `git commit` pentru fiecare corecție separat și pentru funcționalitatea nouă. Sunt necesare minimum patru commituri descriptive. Nu este necesar un raport separat.
 
 ## Verificare și predare
 
@@ -27,4 +27,4 @@ git log --oneline
 git push -u origin examen
 ```
 
-Verifică pe GitHub că ramura examen conține toate modificările și raportul. Predă linkul către ramură, de forma https://github.com/UTILIZATOR/PROIECT/tree/examen.
+Verifică pe GitHub că ramura examen conține toate modificările. Predă linkul către ramură, de forma https://github.com/UTILIZATOR/PROIECT/tree/examen.
