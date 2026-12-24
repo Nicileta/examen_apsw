@@ -4,7 +4,7 @@ import { Car, IdCard, GraduationCap, ArrowRight } from 'lucide-react'
 
 const icons = { Acte: IdCard, Transport: Car, Educație: GraduationCap }
 
-export default function ServiceCard({ service, children }) {
+export default function ServiceCard({ service, children, isFavorite = false, onToggleFavorite }) {
   const Icon = icons[service.category]
   return <article>
     <div className="tag"><Icon size={22}/>{service.category}</div>
@@ -14,6 +14,7 @@ export default function ServiceCard({ service, children }) {
       <span>{service.fee === 0 ? 'Gratuit' : service.fee + ' lei'}</span>
       <Link to={'/servicii/' + service.id}>Detalii <ArrowRight size={17}/></Link>
     </div>
+    <button type="button" className="favorite-toggle" aria-pressed={isFavorite} onClick={onToggleFavorite}>{isFavorite ? 'Elimină din favorite' : 'Adaugă la favorite'}</button>
     {children}
   </article>
 }
