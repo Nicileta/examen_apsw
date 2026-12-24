@@ -38,3 +38,6 @@ footer.wrap { padding:36px 0; font-size:14px }
   nav { gap:2px }
   nav a { padding:8px }
 }
+
+.favorite-toggle { margin-top:16px; border:1px solid #cbdcf2; cursor:pointer }
+.favorite-toggle[aria-pressed="true"] { background:#e9f4f2; color:#075f58 }
